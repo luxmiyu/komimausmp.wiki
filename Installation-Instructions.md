@@ -52,6 +52,8 @@ You'll need a couple things
 
 - Select release 1.19.2 as the version, then press on the green Create button on the bottom right.
 
+  ![img](https://i.imgur.com/GjOM9hd.png)
+
 - Select this newly created installation and launch the game.
 
   ![img](https://i.imgur.com/e17kzf8.png)
