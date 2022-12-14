@@ -68,7 +68,7 @@ You'll need a couple things
 
 ## Install Mods
 
-- Open your `.minecraft` directory. If you're unsure how to get there, open Windows Explorer, type `%appdata` and hit enter, then you'll be able to find a folder called `.minecraft`.
+- Open your `.minecraft` directory. If you're unsure how to get there, open Windows Explorer, type `%appdata%` and hit enter, then you'll be able to find a folder called `.minecraft`.
 
   ![img](https://i.imgur.com/Ssxuqrp.png)
 
