@@ -80,6 +80,10 @@ You'll need a couple things
 
   ![img](https://i.imgur.com/prLqQCG.png)
 
+- You can also download the **Simple Voice Chat Mod** here: https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat/files/4162406
+
+  ![img](https://i.imgur.com/BqZ2HXl.png)
+
 - Next time you launch Minecraft Fabric 1.19.2, it will load all of the mods inside this folder!
 
 ## Config
